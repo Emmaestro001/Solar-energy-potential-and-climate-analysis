@@ -1,0 +1,25 @@
+Parameter,Location,Lag-1,Sen slope per year [95% CI],Change per decade (% of mean; degC for T),p (MK),p (HR),p (TFPW),Result
+Global Horizontal Irradiation (kWh/m2/day),Calabar,0.49,"−0.0055 [−0.0093, −0.0019]",−1.30,0.002,0.037,0.004,SDT
+Relative Humidity (%),Calabar,0.15,"0.0150 [−0.0075, 0.0394]",0.17,0.202,0.202,0.357,NST
+Temperature (oC),Calabar,0.79,"0.0306 [0.0256, 0.0367]",0.31,<0.001,<0.001,<0.001,SIT
+Global Horizontal Irradiation (kWh/m2/day),Yenagoa,0.5,"−0.0059 [−0.0085, −0.0030]",−1.37,<0.001,0.004,<0.001,SDT
+Relative Humidity (%),Yenagoa,0.24,"0.0286 [0.0072, 0.0462]",0.33,0.008,0.005,0.014,SIT
+Temperature (oC),Yenagoa,0.67,"0.0263 [0.0200, 0.0326]",0.26,<0.001,<0.001,<0.001,SIT
+Global Horizontal Irradiation (kWh/m2/day),Abeokuta,0.6,"−0.0059 [−0.0083, −0.0037]",−1.25,<0.001,<0.001,<0.001,SDT
+Relative Humidity (%),Abeokuta,0.68,"0.0890 [0.0473, 0.1339]",1.04,<0.001,<0.001,<0.001,SIT
+Temperature (oC),Abeokuta,0.23,"0.0125 [0.0060, 0.0179]",0.12,<0.001,<0.001,0.001,SIT
+Global Horizontal Irradiation (kWh/m2/day),Titong,0.5,"−0.0044 [−0.0064, −0.0020]",−0.82,<0.001,<0.001,<0.001,SDT
+Relative Humidity (%),Titong,0.67,"−0.1669 [−0.2388, −0.1000]",−2.30,<0.001,0.005,<0.001,SDT
+Temperature (oC),Titong,0.77,"0.0405 [0.0319, 0.0520]",0.40,<0.001,<0.001,<0.001,SIT
+Global Horizontal Irradiation (kWh/m2/day),Enugu,0.63,"−0.0061 [−0.0085, −0.0030]",−1.28,<0.001,0.020,<0.001,SDT
+Relative Humidity (%),Enugu,0.46,"−0.0171 [−0.0613, 0.0219]",−0.21,0.352,0.528,0.112,NST
+Temperature (oC),Enugu,0.72,"0.0300 [0.0227, 0.0388]",0.30,<0.001,<0.001,<0.001,SIT
+Global Horizontal Irradiation (kWh/m2/day),Kaduna,0.54,"−0.0073 [−0.0093, −0.0051]",−1.29,<0.001,<0.001,<0.001,SDT
+Relative Humidity (%),Kaduna,0.7,"−0.1259 [−0.2390, 0.0143]",−1.92,0.078,0.318,0.007,Method-dependent
+Temperature (oC),Kaduna,0.71,"0.0338 [0.0161, 0.0533]",0.34,0.001,0.006,<0.001,SIT
+Global Horizontal Irradiation (kWh/m2/day),Sokoto,0.3,"−0.0050 [−0.0074, −0.0023]",−0.83,<0.001,<0.001,<0.001,SDT
+Relative Humidity (%),Sokoto,0.56,"0.1549 [0.0587, 0.2526]",3.53,0.001,0.026,<0.001,SIT
+Temperature (oC),Sokoto,0.29,"−0.0016 [−0.0160, 0.0117]",−0.02,0.863,0.893,0.503,NST
+Global Horizontal Irradiation (kWh/m2/day),Kukawa,0.7,"−0.0085 [−0.0110, −0.0059]",−1.39,<0.001,<0.001,<0.001,SDT
+Relative Humidity (%),Kukawa,0.55,"0.1231 [0.0338, 0.1938]",3.75,0.006,0.102,<0.001,Method-dependent
+Temperature (oC),Kukawa,0.25,"0.0037 [−0.0121, 0.0180]",0.04,0.693,0.693,0.754,NST

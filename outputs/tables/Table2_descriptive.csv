@@ -1,0 +1,25 @@
+Parameter,Location,Mean,Std,Min,Median,Max
+Global Horizontal Irradiation (kWh/m2/day),Calabar,4.26,0.13,3.99,4.25,4.62
+Global Horizontal Irradiation (kWh/m2/day),Yenagoa,4.27,0.11,4.11,4.26,4.52
+Global Horizontal Irradiation (kWh/m2/day),Abeokuta,4.7,0.11,4.49,4.69,4.97
+Global Horizontal Irradiation (kWh/m2/day),Titong,5.37,0.1,5.2,5.36,5.64
+Global Horizontal Irradiation (kWh/m2/day),Enugu,4.79,0.11,4.61,4.79,5.0
+Global Horizontal Irradiation (kWh/m2/day),Kaduna,5.68,0.12,5.43,5.67,5.89
+Global Horizontal Irradiation (kWh/m2/day),Sokoto,6.02,0.11,5.81,6.01,6.31
+Global Horizontal Irradiation (kWh/m2/day),Kukawa,6.14,0.13,5.85,6.11,6.39
+Relative Humidity (%),Calabar,86.88,0.86,85.05,86.88,88.71
+Relative Humidity (%),Yenagoa,87.58,0.83,85.79,87.68,89.05
+Relative Humidity (%),Abeokuta,85.22,1.81,80.86,85.46,88.05
+Relative Humidity (%),Titong,72.53,3.53,63.6,72.39,80.49
+Relative Humidity (%),Enugu,82.38,1.99,73.62,82.58,85.19
+Relative Humidity (%),Kaduna,65.55,4.91,53.78,66.04,73.02
+Relative Humidity (%),Sokoto,43.94,4.25,36.49,43.14,56.06
+Relative Humidity (%),Kukawa,32.81,3.35,26.86,32.1,40.95
+Temperature (oC),Calabar,25.66,0.44,24.87,25.65,26.7
+Temperature (oC),Yenagoa,25.67,0.41,24.95,25.67,26.75
+Temperature (oC),Abeokuta,25.66,0.3,24.88,25.66,26.28
+Temperature (oC),Titong,21.96,0.67,20.74,22.02,23.76
+Temperature (oC),Enugu,25.18,0.51,24.28,25.23,26.81
+Temperature (oC),Kaduna,23.72,0.87,22.41,23.56,25.79
+Temperature (oC),Sokoto,27.67,0.55,26.0,27.7,28.64
+Temperature (oC),Kukawa,29.19,0.56,28.06,29.2,30.19

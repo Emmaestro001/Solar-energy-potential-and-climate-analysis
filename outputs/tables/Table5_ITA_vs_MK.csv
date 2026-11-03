@@ -1,0 +1,25 @@
+Parameter,Location,Low,Mid,High,MK (corrected tests)
+Global Horizontal Irradiation (kWh/m2/day),Calabar,−2.9*,−2.5*,−3.1*,Yes (-)
+Relative Humidity (%),Calabar,+0.6,+0.5,+0.6,No
+Temperature (oC),Calabar,+0.57*,+0.55*,+0.58*,Yes (+)
+Global Horizontal Irradiation (kWh/m2/day),Yenagoa,−1.4*,−3.0*,−3.7*,Yes (-)
+Relative Humidity (%),Yenagoa,+0.4,+0.6*,+0.5,Yes (+)
+Temperature (oC),Yenagoa,+0.52*,+0.47*,+0.47*,Yes (+)
+Global Horizontal Irradiation (kWh/m2/day),Abeokuta,−2.6*,−2.3*,−3.4*,Yes (-)
+Relative Humidity (%),Abeokuta,+3.1*,+2.2*,+2.2*,Yes (+)
+Temperature (oC),Abeokuta,+0.07,+0.12,+0.23,Yes (+)
+Global Horizontal Irradiation (kWh/m2/day),Titong,−2.0*,−2.3*,−3.0*,Yes (-)
+Relative Humidity (%),Titong,−3.0,−2.5,−3.8*,Yes (-)
+Temperature (oC),Titong,+0.80*,+0.68*,+0.71*,Yes (+)
+Global Horizontal Irradiation (kWh/m2/day),Enugu,−2.8*,−2.7*,−2.6*,Yes (-)
+Relative Humidity (%),Enugu,−2.4,+0.2,+0.6,No
+Temperature (oC),Enugu,+0.50*,+0.56*,+0.67*,Yes (+)
+Global Horizontal Irradiation (kWh/m2/day),Kaduna,−3.5*,−3.1*,−3.0*,Yes (-)
+Relative Humidity (%),Kaduna,−7.5,−8.0*,−3.6,Method-dependent
+Temperature (oC),Kaduna,+0.83*,+1.13*,+1.15*,Yes (+)
+Global Horizontal Irradiation (kWh/m2/day),Sokoto,−2.1*,−2.0*,−2.3*,Yes (-)
+Relative Humidity (%),Sokoto,+5.8*,+6.3*,+15.0*,Yes (+)
+Temperature (oC),Sokoto,−0.44,−0.08,+0.09,No
+Global Horizontal Irradiation (kWh/m2/day),Kukawa,−2.5*,−2.7*,−3.0*,Yes (-)
+Relative Humidity (%),Kukawa,+5.4*,+7.8,+10.5*,Method-dependent
+Temperature (oC),Kukawa,+0.02,−0.03,+0.16,No

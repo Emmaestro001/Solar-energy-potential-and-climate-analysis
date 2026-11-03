@@ -1,0 +1,9 @@
+Location,GHI 1984-2024,GHI 2001-2024,RH 1981-2024,RH 2001-2024,Temperature 1981-2024,Temperature 2001-2024
+Calabar,SDT,NST,NST,SDT,SIT,SIT
+Yenagoa,SDT,NST,SIT,NST,SIT,SIT
+Abeokuta,SDT,NST,SIT,NST,SIT,Method (+)
+Titong,SDT,NST,SDT,NST,SIT,Method (+)
+Enugu,SDT,NST,NST,SDT,SIT,SIT
+Kaduna,SDT,NST,Method (−),SIT,SIT,Method (−)
+Sokoto,SDT,NST,SIT,SIT,NST,SDT
+Kukawa,SDT,Method (−),Method (+),SIT,NST,SDT
